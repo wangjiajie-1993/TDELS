@@ -1,3 +1,3 @@
 # TDELS
 
-The source code will be released once the paper is accepted.
+Underwater image restoration via physical imaging model-based transmission distribution estimation in logarithmic space.
